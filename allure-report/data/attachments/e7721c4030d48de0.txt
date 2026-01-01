@@ -1,0 +1,6 @@
+rahulshettyacademy
+rahulshettyacademy
+true
+iphone X
+Nokia Edge
+[ 'iphone X', 'Samsung Note 8', 'Nokia Edge', 'Blackberry' ]

@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"0b0b9b7c1e4643f3ac87f525f11b3e93","name":"chromium execution","statistic":{"failed":0,"broken":0,"skipped":0,"passed":5,"unknown":0,"total":5}},{"uid":"707abfc635b924b8eec568bc5dd8d085","name":"firefox execution","statistic":{"failed":0,"broken":0,"skipped":0,"passed":5,"unknown":0,"total":5}}]}

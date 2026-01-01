@@ -1,0 +1,22 @@
+{
+  "name": "playwright-learning",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "regression": "npx playwright test",
+    "CustomConfig": "npx playwright test tests/UIBasicstest.spec.js --config playwright.config1.js --project \"chromium execution\"",
+    "WebExecution": "npx playwright test tests/WebApi1Part1.spec.js --config playwright.config.js --project \"chromium execution\" --grep @web"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1",
+    "allure-playwright": "^3.4.3"
+  },
+  "dependencies": {
+    "typescript": "^5.9.3"
+  }
+}
